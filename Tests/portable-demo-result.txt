@@ -1,0 +1,8 @@
+NeuroMed - educational simulation
+Critical patient ESI: 1, score: 80, ambulance: 2
+Educational simulation only. Follow emergency dispatcher instructions. CPR scenario: request emergency assistance and an AED; follow dispatcher-led CPR.
+ML second opinion: 0.185036
+Escalated patient ESI: 1, status IN_ER
+Surgical patient: Surgery
+National ID lookup: Critical
+Demo completed.

@@ -1,0 +1,7 @@
+build/
+**/build/
+**/.vs/
+**/__pycache__/
+*.pdb
+*.obj
+*.ilk

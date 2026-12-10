@@ -1,0 +1,12 @@
+Internal ctest changing into directory: C:/Users/Huawei/OneDrive/Documents/ChatGPT/rawan/tmp/neuromed-submission-build
+Test project C:/Users/Huawei/OneDrive/Documents/ChatGPT/rawan/tmp/neuromed-submission-build
+    Start 1: NeuroMedCore
+1/3 Test #1: NeuroMedCore .....................   Passed    0.06 sec
+    Start 2: NeuroMedConsoleDemo
+2/3 Test #2: NeuroMedConsoleDemo ..............   Passed    0.04 sec
+    Start 3: NeuroMedGUIActions
+3/3 Test #3: NeuroMedGUIActions ...............   Passed    0.11 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =   0.22 sec

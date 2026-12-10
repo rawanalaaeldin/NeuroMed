@@ -1,0 +1,7 @@
+MSBuild version 17.14.23+b0019275e for .NET Framework
+
+  neuromed_core.vcxproj -> C:\Users\Huawei\OneDrive\Documents\ChatGPT\rawan\tmp\neuromed-submission-build\Release\neuromed_core.lib
+  NeuroMed_GUI.vcxproj -> C:\Users\Huawei\OneDrive\Documents\ChatGPT\rawan\tmp\neuromed-submission-build\Release\NeuroMed_GUI.exe
+  NeuroMed.vcxproj -> C:\Users\Huawei\OneDrive\Documents\ChatGPT\rawan\tmp\neuromed-submission-build\Release\NeuroMed.exe
+  NeuroMedTests.vcxproj -> C:\Users\Huawei\OneDrive\Documents\ChatGPT\rawan\tmp\neuromed-submission-build\Release\NeuroMedTests.exe
+  NeuroMedGUIActionTests.vcxproj -> C:\Users\Huawei\OneDrive\Documents\ChatGPT\rawan\tmp\neuromed-submission-build\Release\NeuroMedGUIActionTests.exe

@@ -23,7 +23,7 @@ https://github.com/rawanalaaeldin/NeuroMed
 | Areej Ramadan Metwally | 25030238 | G3 |
 
 Kareem Ibrahim Mahmoud Asker is the team leader. Names and groups come from the
-original proposal. Noureldin's ID was corrected by the team to 25030144.
+original proposal.
 
 ## Open the finished application (Windows x64)
 

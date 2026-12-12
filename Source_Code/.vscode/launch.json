@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "NeuroMed GUI",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/Release/NeuroMed_GUI.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/build/Release",
+      "stopAtEntry": false,
+      "console": "internalConsole",
+      "preLaunchTask": "NeuroMed: Build"
+    }
+  ]
+}

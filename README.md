@@ -38,7 +38,6 @@ The included Windows binaries require a compatible Windows x64 computer.
 - `Screenshots/`: actual captures of the running desktop application.
 - `Tests/`: build and verification logs.
 - `Reference_Documents/`: original proposal, team task plan and supplied AI guide.
-- `GitHub_Link.txt`: public repository address once publication is completed.
 
 ## Build from source on Windows
 
@@ -58,6 +57,14 @@ Use `-DNEUROMED_BUILD_TESTS=OFF` to omit automated test executables.
 For Linux, install a C++17 compiler, CMake >=3.21 and system SFML 2.6, then use
 the same commands without the Visual Studio generator and configuration flags.
 Linux builds were not verified for this submission.
+
+## Run from VS Code on this laptop
+
+The Microsoft C/C++ and CMake Tools extensions are installed. Open `Source_Code`
+as the VS Code folder, select `NeuroMed GUI`, then press Ctrl+F5 (run) or F5
+(debug). The supplied launch configuration configures and builds the whole
+project before launching. Ctrl+Shift+B builds without launching.
+The preset uses Visual Studio 2022 x64 and the included SFML SDK.
 
 ## Quick demonstration
 

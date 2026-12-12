@@ -8,6 +8,10 @@ Data Structures, CS-CF216, academic year 2026/2027.
 Instructor: Dr. Shimaa Ayman  
 Teaching assistants: Mohamed Saeed, Mohamed Khaled, Sherine.
 
+## Public GitHub repository
+
+https://github.com/rawanalaaeldin/NeuroMed
+
 ## Team
 
 | Student | University ID | Group |
@@ -38,6 +42,8 @@ The included Windows binaries require a compatible Windows x64 computer.
 - `Screenshots/`: actual captures of the running desktop application.
 - `Tests/`: build and verification logs.
 - `Reference_Documents/`: original proposal, team task plan and supplied AI guide.
+
+- `GitHub_Link.txt`: public repository URL for project submission.
 
 ## Build from source on Windows
 
